@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gypsy Espresso | Buy Speciality Online </title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'theme-bg': '#fcfbf9',
+                        'theme-bg-accent': '#f5f2ec',
+                        'theme-text': '#212121',
+                        'theme-text-light': '#636262',
+                        'theme-accent': '#ab8c52',
+                        'theme-accent-hover': '#806430',
+                        'theme-accent-light': '#e8d4ae',
+                        'theme-border': '#d1cdc4',
+                        'theme-dark-bg': '#212121',
+                        'theme-dark-text': '#ffffff',
+                        'theme-footer-bg': '#eae6dd',
+                    },
+                    fontFamily: {
+                        'bricolage': ['"Bricolage Grotesque"', 'sans-serif'],
+                        'dm-sans': ['"DM Sans"', 'sans-serif'],
+                        'karla': ['"Karla"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'body-small': ['0.875rem', '1.5'], // 14px
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #fcfbf9;
+            color: #212121;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+        .announcement-bar {
+            background-color: #212121;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar w-full py-2 text-center text-sm font-medium tracking-wider uppercase">
+        <p>FREE SHIPPING AUSTRALIA-WIDE ON ORDERS OVER $95</p>
+    </div>
+
+    <!-- Header -->
+    <header class="w-full border-b border-theme-border bg-theme-bg sticky top-0 z-50">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Mobile Menu Button (Left) -->
+            <div class="lg:hidden flex items-center">
+                <button class="p-2 -ml-2 text-theme-text hover:text-theme-accent">
+                    <span class="sr-only">Open menu</span>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <span class="ml-2 text-sm font-medium uppercase hidden sm:inline-block">Menu</span>
+                </button>
+                <!-- Mobile Search (Next to menu) -->
+                <button class="p-2 ml-2 text-theme-text hover:text-theme-accent">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Desktop Logo (Left) -->
+            <div class="hidden lg:flex lg:flex-1 lg:items-center">
+                <a href="index.html" class="block">
+                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_LogoBlack.png?v=1740449931&width=230" alt="Gypsy Espresso" class="h-12 w-auto">
+                </a>
+            </div>
+
+            <!-- Mobile Logo (Center) -->
+            <div class="lg:hidden flex-1 flex justify-center">
+                <a href="#" class="block">
+                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_LogoBlack.png?v=1740449931&width=190" alt="Gypsy Espresso" class="h-10 w-auto">
+                </a>
+            </div>
+
+            <!-- Desktop Navigation (Center) -->
+            <nav class="hidden lg:flex lg:space-x-8 uppercase text-sm font-medium tracking-wider">
+                <div class="relative group">
+                    <button class="text-theme-text hover:text-theme-accent flex items-center">
+                        <a href="shop.html" class="">Shop Coffee</a>
+                        <!-- Dropdown indicator could go here -->
+                    </button>
+                    <!-- Dropdown Placeholder -->
+                    <div class="absolute left-0 mt-2 w-48 bg-white shadow-lg rounded-md hidden group-hover:block border border-gray-100 py-2">
+                        <a href="shop.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Shop All</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Specialty Coffee</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Matcha</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Merch</a>
+                        <a href="gift-cart.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Gift Cards</a>
+                    </div>
+                </div>
+                <a href="#" class="text-theme-text hover:text-theme-accent">Potts Point Cafe</a>
+            </nav>
+
+            <!-- Right Icons (Account, Search, Cart) -->
+            <div class="flex items-center justify-end lg:flex-1 space-x-4">
+                <!-- Desktop Account -->
+                <a href="#" class="hidden lg:flex items-center text-theme-text hover:text-theme-accent uppercase text-sm font-medium tracking-wider">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                    Account
+                </a>
+
+                <!-- Desktop Search -->
+                <button class="hidden lg:flex items-center text-theme-text hover:text-theme-accent uppercase text-sm font-medium tracking-wider">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    Search
+                </button>
+
+                <!-- Cart (Mobile & Desktop) -->
+                <a href="gift-cart.html" class="flex items-center text-theme-text hover:text-theme-accent uppercase text-sm font-medium tracking-wider group">
+                    <span class="hidden lg:inline mr-2">Cart</span>
+                    <span class="hidden lg:inline mr-1 text-theme-accent">0</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                    </svg>
+                </a>
+
+                <!-- Aboute -->
+                 <a href="aboute.html" class="hidden lg:flex items-center text-theme-text hover:text-theme-accent uppercase text-sm font-medium tracking-wider text-black">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                    Aboute
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Placeholder -->
+    <main>
+        <!-- Hero Section -->
+        <section class="relative w-full h-[500px] md:h-[600px] lg:h-[700px] overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 w-full h-full">
+                <picture>
+                    <source media="(min-width: 750px)" srcset="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_PottsPoint_1kg_Website_05-_07_08_2025.jpg?v=1754633909&width=1296">
+                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_SocialSharingImage.jpg?v=1754870631&width=1200" alt="Gypsy Espresso Hero" class="w-full h-full object-cover">
+                </picture>
+            </div>
+            
+            <!-- Overlay Content -->
+            <div class="absolute inset-0 flex items-center justify-center bg-black/20">
+                <div class="text-center text-white px-4 max-w-3xl">
+                    <div class="text-xl md:text-3xl font-bold font-dm-sans tracking-wide mb-8 uppercase drop-shadow-md">
+                        <p><strong>Specialty Coffee Roasted Daily in Sydney</strong></p>
+                    </div>
+                    <a href="#" class="inline-block bg-red-500 text-black border-theme-text px-8 py-4 text-base font-karla font-normal tracking-wide uppercase hover:bg-transparent hover:text-white hover:border-white transition-colors duration-300">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rich Text Section -->
+        <section class="py-16 md:py-24 bg-theme-bg text-center px-4">
+            <div class="max-w-4xl mx-auto">
+                <p class="text-lg md:text-xl font-bold font-dm-sans leading-relaxed uppercase text-theme-text tracking-wide">
+                    Gypsy Espresso was founded in 2012 in Sydney’s Potts Point.<br class="hidden md:block">
+                    We supply our Coffee Beans to some of Australia’s best cafes<br class="hidden md:block">
+                    and to the homes of Australia’s greatest coffee drinkers.
+                </p>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="py-12 bg-theme-bg-accent">
+            <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Tabs/Heading -->
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl font-bold font-bricolage uppercase tracking-wide">Shop Coffee</h2>
+                </div>
+                
+                <!-- Grid -->
+                <div class="snap-x ... grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+
+                    <div class="max-w-[1248px] mx-auto px-4 sm:px-6 lg:px-8 h-90 overflow-x-auto">
+                        <div class="flex space-x-4">
+                            
+                            <!-- Product 1 -->
+                            <div class="snap-start scroll-ml-6 ... ">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200 relative">
+                                    <span class="absolute top-2 left-2 bg-red-500 text-xs font-bold px-2 py-1 uppercase z-10 tracking-wider">Our House Blend</span>
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_PottsPoint_1kg_Website_01_07_08_2025.jpg?width=600" alt="Potts Point - The Cafe Blend" class="h-full w-full object-cover object-center group-hover:opacity-0 transition-opacity duration-300 absolute inset-0">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_PottsPoint_1kg_Website_02_07_08_2025.jpg?width=600" alt="Potts Point - The Cafe Blend Hover" class="h-full w-full object-cover object-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute inset-0">
+                                </div>
+                                <div class="snap-start scroll-ml-6 ... mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Potts Point - The Cafe Blend</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 210.092,77 IDR
+                                    </p>
+                                </div>
+                            </div>
+                        
+                            <!-- Product 2 -->
+                            <div class="group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_CinnamonDaydream_Website_06_08_2025.jpg?width=600" alt="Seasonal Blend - Cinnamon Daydream" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Seasonal Blend - Cinnamon Daydream</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 276.437,85 IDR
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Product 3 -->
+                            <div class="group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_Colombia_JairoArcila_Website_06_08_2025.jpg?width=600" alt="Colombia - Jairo Arcila" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Colombia - Jairo Arcila</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">Rp 331.725,42 IDR</p>
+                                </div>
+                            </div>
+
+                            <!-- Product 4 -->
+                            <div class="snap-start scroll-ml-6 ... group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_Kenya_Rianjagi_Website_06_08_2025.jpg?width=600" alt="Kenya - Embu, Rianiagi" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Kenya - Embu, Rianiagi</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 243.265,31 IDR
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Product 5 -->
+                            <div class="snap-start scroll-ml-6 ... group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_Ethiopa_Guji_Website_06_08_2025.jpg?width=600" alt="Ethiopia - Guji, Guribea" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Ethiopia - Guji, Guribea</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 243.265,31 IDR
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 6 -->
+                            <div class="group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_Colombia_LaUnion_Website_06_08_2025.jpg?width=600" alt="Colombia - La Union" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Colombia - La Union</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 243.265,31 IDR
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 7 -->
+                            <div class="group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_Popayan_Decaf_Website_06_08_2025.jpg?width=600" alt="Decaf - Popayán, Cauca" class="h-full w-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Decaf - Popayán, Cauca</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">
+                                        <small class="text-xs">From</small> Rp 243.265,31 IDR
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Product 8 -->
+                            <div class="group relative">
+                                <div class="w-72 h-72 aspect-[3/4] w-full overflow-hidden bg-gray-200 relative">
+                                     <span class="absolute top-2 left-2 bg-theme-text text-white text-xs font-bold px-2 py-1 uppercase z-10 tracking-wider">Sold Out</span>
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_ProductImage_MatchaOriginal_Website_07_08_2025.jpg?width=600" alt="Matcha Latte - Original" class="h-full w-full object-cover object-center group-hover:opacity-0 transition-opacity duration-300 absolute inset-0">
+                                    <img src="//gypsyespresso.com.au/cdn/shop/files/GE_SupportingImage_MatchaGroup_Website_07_08_2025.jpg?width=600" alt="Matcha Latte - Original Hover" class="h-full w-full object-cover object-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute inset-0">
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <h3 class="text-base font-medium text-theme-text uppercase tracking-wide">
+                                        <a href="#">Matcha Latte - Original</a>
+                                    </h3>
+                                    <p class="mt-1 text-base text-theme-text-light">Rp 541.818,19 IDR</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Section -->
+        <section class="w-full grid grid-cols-1 md:grid-cols-2">
+            <!-- Image -->
+            <div class="relative h-[400px] md:h-[600px]">
+                <img src="//gypsyespresso.com.au/cdn/shop/files/GE_SubscriptionImage_Aug2025.jpg?width=1000" alt="Coffee Subscriptions" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+            <!-- Content -->
+            <div class="bg-theme-bg flex items-center justify-center p-12 md:p-24">
+                <div class="text-left max-w-md">
+                    <p class="text-sm font-bold uppercase tracking-widest mb-4 text-theme-text-light">Coffee Subscriptions</p>
+                    <h2 class="text-2xl md:text-4xl font-bold font-bricolage mb-6 uppercase leading-tight">Never run out of coffee</h2>
+                    <p class="text-lg text-theme-text mb-8">Subscribe to your favourite coffee — pause or cancel anytime.</p>
+                    <a href="#" class="inline-block bg-theme-text text-white border border-theme-text px-8 py-4 text-base font-karla font-normal tracking-wide uppercase hover:bg-transparent hover:text-theme-text transition-colors duration-300">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <br><br><br><br><br>
+
+    <!-- Footer -->
+    <footer class="bg-theme-footer-bg text-theme-text py-16">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- Info -->
+            <div>
+                <h3 class="font-bold uppercase tracking-widest mb-6 text-sm">Info</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-theme-accent transition-colors">About Us</a></li>
+                    <li><a href="#" class="hover:text-theme-accent transition-colors">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-theme-accent transition-colors">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-theme-accent transition-colors">Manage Coffee Subscriptions (ReCharge)</a></li>
+                    <li><a href="#" class="hover:text-theme-accent transition-colors">Wholesale Enquires</a></li>
+                </ul>
+            </div>
+            <!-- Connect -->
+            <div>
+                <h3 class="font-bold uppercase tracking-widest mb-6 text-sm">Connect with US</h3>
+                <div class="space-y-3 text-sm">
+                    <p><a href="#" class="hover:text-theme-accent transition-colors">Instagram</a></p>
+                    <p><a href="#" class="hover:text-theme-accent transition-colors">Facebook</a></p>
+                </div>
+            </div>
+            <!-- Newsletter -->
+            <div>
+                <h3 class="font-bold uppercase tracking-widest mb-6 text-sm">GYPSY INSIDERS</h3>
+                <p class="text-sm mb-4">Get early access to new roasts, member-only discounts, and exclusive offers.</p>
+                <form class="flex flex-col space-y-2">
+                    <input type="text" placeholder="Name" class="bg-transparent border border-theme-border p-3 text-sm focus:outline-none focus:border-theme-text placeholder-theme-text-light">
+                    <input type="email" placeholder="Email" class="bg-transparent border border-theme-border p-3 text-sm focus:outline-none focus:border-theme-text placeholder-theme-text-light">
+                    <button type="submit" class="bg-theme-accent text-white border border-theme-accent px-6 py-3 text-sm font-bold uppercase tracking-widest hover:bg-transparent hover:text-theme-accent transition-colors duration-300">BECOME A GYPSY</button>
+                </form>
+            </div>
+        </div>
+        <!-- Bottom -->
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-theme-border flex flex-col md:flex-row justify-between items-center text-xs text-theme-text-light">
+            <div class="flex space-x-4">
+                <p>&copy; Gypsy Espresso 2025</p>
+                <a href="#" class="hover:text-theme-text">Powered by Shopify</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
